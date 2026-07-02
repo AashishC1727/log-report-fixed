@@ -1,0 +1,112 @@
+{
+    "id": "2dc41b71-ca63-43a9-9423-d0548e8192f9",
+    "task_name": "dynamo/log-report",
+    "trial_name": "log-report__t9ehs4d",
+    "trial_uri": "file:///Users/aashish/Downloads/log-report/jobs/2026-07-02__16-48-38/log-report__t9ehs4d",
+    "task_id": {
+        "path": "."
+    },
+    "source": null,
+    "task_checksum": "1a65c39f296ca89e052a607b68b9f4199b8e4d833d3266375bdb8a1ed1f764a7",
+    "config": {
+        "task": {
+            "path": ".",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "log-report__t9ehs4d",
+        "trials_dir": "jobs/2026-07-02__16-48-38",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "env": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": true,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "env": {},
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "env": {},
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "a9b86ea7-8efc-49c7-96b1-18bee7f217eb"
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": null,
+    "exception_info": {
+        "exception_type": "RewardFileNotFoundError",
+        "exception_message": "No reward file found at jobs/2026-07-02__16-48-38/log-report__t9ehs4d/verifier/reward.txt or jobs/2026-07-02__16-48-38/log-report__t9ehs4d/verifier/reward.json",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/Users/aashish/.local/share/uv/tools/harbor/lib/python3.14/site-packages/harbor/trial/trial.py\", line 345, in run\n    await self._run()\n  File \"/Users/aashish/.local/share/uv/tools/harbor/lib/python3.14/site-packages/harbor/trial/single_step.py\", line 46, in _run\n    await self._run_verifier()\n  File \"/Users/aashish/.local/share/uv/tools/harbor/lib/python3.14/site-packages/harbor/trial/single_step.py\", line 99, in _run_verifier\n    self.result.verifier_result = await self._run_shared_verifier(\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<2 lines>...\n    )\n    ^\n  File \"/Users/aashish/.local/share/uv/tools/harbor/lib/python3.14/site-packages/harbor/trial/trial.py\", line 519, in _run_shared_verifier\n    return await asyncio.wait_for(\n           ^^^^^^^^^^^^^^^^^^^^^^^\n        verifier.verify(), timeout=timeout_sec\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/Users/aashish/.local/share/uv/python/cpython-3.14.6-macos-aarch64-none/lib/python3.14/asyncio/tasks.py\", line 488, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/Users/aashish/.local/share/uv/tools/harbor/lib/python3.14/site-packages/harbor/verifier/verifier.py\", line 232, in verify\n    raise RewardFileNotFoundError(\n    ...<3 lines>...\n    )\nharbor.verifier.verifier.RewardFileNotFoundError: No reward file found at jobs/2026-07-02__16-48-38/log-report__t9ehs4d/verifier/reward.txt or jobs/2026-07-02__16-48-38/log-report__t9ehs4d/verifier/reward.json\n",
+        "occurred_at": "2026-07-02T16:50:18.919209"
+    },
+    "started_at": "2026-07-02T11:18:38.337936Z",
+    "finished_at": "2026-07-02T11:20:20.862607Z",
+    "environment_setup": {
+        "started_at": "2026-07-02T11:18:38.374047Z",
+        "finished_at": "2026-07-02T11:20:14.460822Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-07-02T11:20:14.460976Z",
+        "finished_at": "2026-07-02T11:20:14.461112Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-07-02T11:20:14.461298Z",
+        "finished_at": "2026-07-02T11:20:15.236720Z"
+    },
+    "verifier": {
+        "started_at": "2026-07-02T11:20:16.039130Z",
+        "finished_at": "2026-07-02T11:20:18.915433Z"
+    },
+    "step_results": null
+}
